@@ -38,10 +38,10 @@ developer, you're welcome here!
 
 ## 📂 Project Roadmap
 
-- [ ] Create our first Python script
-- [ ] Add automated tests with pytest
-- [ ] Configure GitHub Actions
-- [ ] Add code quality checks
+- [X] Create our first Python script
+- [X] Add automated tests with pytest
+- [X] Configure GitHub Actions
+- [X] Add code quality checks
 - [ ] Create beginner-friendly issues
 - [ ] Welcome our first contributors
 - [ ] Build real-world automation tools
