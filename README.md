@@ -48,7 +48,7 @@ developer, you're welcome here!
 
 ## 🤝 Contributing
 
-Contributions are welcome!
+Contributions are welcome! 🤝
 
 You can help by:
 
