@@ -1,81 +1,71 @@
 # 🐍 PyOps Lab
 
-### Learn Python. Automate Everything. Build Together.
+### Python Automation | DevOps | DevSecOps
 
-Welcome to **PyOps Lab**, an open-source playground
-for Python automation, testing, and DevOps.
+An open-source Python automation toolkit focused on
+practical IT operations, automated testing, and secure development.
 
-Our mission is simple:
+**Learn by building. Automate with confidence.**
 
-**Learn by building real automation projects together.**
+## 🚀 Features
 
-## 🚀 About the Project
-
-PyOps Lab is a community-driven project where
-developers can learn, experiment, and contribute
-Python automation solutions.
-
-Whether you're a beginner or an experienced
-developer, you're welcome here!
+- 🖥️ Health Checker with simulated disk monitoring
+- 📊 Log Analyzer
+- 📄 JSON Report Export with overwrite protection
+- 💻 Command-Line Interface (CLI)
+- 🧪 Automated testing with pytest
+- ⚙️ CI pipeline with GitHub Actions
+- 🔍 Code quality checks with Ruff
+- 🔐 Dependency monitoring with Dependabot
 
 ## 🛠️ Tech Stack
 
-- 🐍 Python
-- ⚙️ GitHub Actions
-- 🧪 pytest
-- 🔄 CI/CD
-- ☁️ Cloud Automation (Planned)
-- 🔐 IT Automation (Planned)
+`Python` `Git` `GitHub Actions` `pytest` `Ruff` `CI/CD`
 
-## 🎯 Project Goals
+## ⚡ Quick Start
 
-- Build practical Python automation tools
-- Learn automated testing
-- Explore GitHub Actions
-- Practice CI/CD workflows
-- Encourage open-source collaboration
-- Help developers improve their skills
+Clone the repository:
 
-## 📂 Project Roadmap
+    git clone https://github.com/diego-monfort-landolt/PyOps-Lab.git
+    cd PyOps-Lab
 
-- [X] Create our first Python script
-- [X] Add automated tests with pytest
-- [X] Configure GitHub Actions
-- [X] Add code quality checks
-- [ ] Create beginner-friendly issues
-- [ ] Welcome our first contributors
-- [ ] Build real-world automation tools
+Install dependencies:
+
+    python -m pip install -r requirements.txt
+
+Run the CLI:
+
+    PYTHONPATH=src python -m pyops_lab --help
+
+Run automated tests:
+
+    python -m pytest -v
+
+Check code quality:
+
+    python -m ruff check .
+
+## 🗺️ Roadmap
+
+- [x] Python automation utilities
+- [x] Automated tests and CI
+- [x] CLI foundation
+- [x] JSON overwrite protection
+- [ ] Advanced log analysis
+- [ ] Docker containerization
+- [ ] Automated security scanning
+- [ ] Cloud automation integrations
 
 ## 🤝 Contributing
 
-Contributions are welcome! 🤝
+Contributions, bug reports, and feature suggestions are welcome.
 
-You can help by:
-
-- 🐛 Reporting bugs
-- 💡 Suggesting new features
-- 🐍 Writing Python scripts
-- 🧪 Improving tests
-- 📚 Improving documentation
-
-Beginners are especially welcome!
-
-Check our GitHub Issues to find opportunities
-to contribute.
-
-## 🌟 Our Philosophy
-
-Learn together.
-Build together.
-Improve together.
-
-Every contribution matters.
+Beginners are encouraged to participate!
 
 ## 📜 License
 
-This project is licensed under the MIT License.
+MIT License
 
 ---
 
-⭐ If you like this project, consider giving it
-a star and helping us grow the community!
+⭐ If you find this project useful, consider starring it!
