@@ -65,7 +65,5 @@ Beginners are encouraged to participate!
 ## 📜 License
 
 MIT License
-
 ---
-
 ⭐ If you find this project useful, consider starring it!
