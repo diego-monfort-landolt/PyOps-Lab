@@ -14,7 +14,7 @@ VALID_EVENTS = {
 def parse_timestamp(value: str) -> datetime:
     """Parse an ISO 8601 timestamp and normalize it to UTC."""
     if not isinstance(value, str):
-        raise ValueError("Timestamp must be a string")
+        raise TypeError("Timestamp must be a string")
 
     try:
         timestamp = datetime.fromisoformat(
@@ -32,7 +32,7 @@ def parse_timestamp(value: str) -> datetime:
 def validate_event(event: dict[str, Any]) -> dict[str, Any]:
     """Validate and normalize a security event."""
     if not isinstance(event, dict):
-        raise ValueError("Security event must be a dictionary")
+        raise TypeError("Security event must be a dictionary")
 
     required_fields = {
         "timestamp",
@@ -84,21 +84,21 @@ def analyze_security_logs(
     Detection is grouped by user and source IP address.
     """
     if isinstance(threshold, bool) or not isinstance(threshold, int):
-        raise ValueError("Threshold must be a positive integer")
+        raise TypeError("Threshold must be a positive integer")
 
     if threshold < 1:
-        raise ValueError("Threshold must be a positive integer")
+        raise TypeError("Threshold must be a positive integer")
 
     if isinstance(window_minutes, bool) or not isinstance(
         window_minutes, int
     ):
-        raise ValueError("Window must be a positive integer")
+        raise TypeError("Window must be a positive integer")
 
     if window_minutes < 1:
-        raise ValueError("Window must be a positive integer")
+        raise TypeError("Window must be a positive integer")
 
     if not isinstance(events, list):
-        raise ValueError("Events must be provided as a list")
+        raise TypeError("Events must be provided as a list")
 
     normalized_events = [
         validate_event(event)
