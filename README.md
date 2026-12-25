@@ -52,8 +52,8 @@ Check code quality:
 - [x] CLI foundation
 - [x] JSON overwrite protection
 - [X] Advanced log analysis
-- [ ] Docker containerization
-- [ ] Automated security scanning
+- [X] Docker containerization
+- [X] Automated security scanning
 - [ ] Cloud automation integrations
 
 ## 🤝 Contributing
